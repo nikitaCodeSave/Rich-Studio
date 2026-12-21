@@ -46,7 +46,7 @@ services:
     logging: *logging
 
   litestream:
-    image: litestream/litestream:0.5.18@sha256:513bff62a88fc0c86c73d27333c41c54c89fe890a7c32a551600adff9309b11b
+    image: litestream/litestream:0.5.21@sha256:6b1f965e3f8d6bc6b8b6664f956526b340e10b5f7ae04dc2b51c9cbce097d1a1
     command: replicate
     user: "10001:10001"                           # the studio's user: Litestream writes next to studio.db
     env_file: litestream.env                      # LITESTREAM_REPLICA_URL and the S3 keys: only here, not in the studio
